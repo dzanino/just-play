@@ -2,12 +2,12 @@
 const I18N = (() => {
   const T = {
     sk: {
-      tag: "Je to o hraní, nie o výhre.",
-      lead: "Desať retro hier pre iPhone, iPad a Mac z čias Atari 800XL a Amigy, Workbench s disketami, 12 vajíčok a tri kľúče k skrytej Diskete 2. Bez reklám, bez háčikov.",
-      soon: "Stiahnuť v App Store", m1h: "HRA", m1: "Úrovne, ktoré sa dajú vyhrať. Každá ďalšia je o kúsok ťažšia.",
+      tag: "Je to o hraní, nie o výhre.",
+      lead: "Desať retro hier pre iPhone, iPad a Mac z čias Atari 800XL a Amigy, Workbench s disketami, 12 vajíčok a tri kľúče k skrytej Diskete 2. Bez reklám, bez háčikov.",
+      soon: "Stiahnuť v App Store", m1h: "HRA", m1: "Úrovne, ktoré sa dajú vyhrať. Každá ďalšia je o kúsok ťažšia.",
       m2h: "PARADOX", m2: "Verzie, ktoré vyhrať nejde. Tlačidlo PREČO NIE ukáže matematický dôkaz.",
-      gh: "Desať hier", f1: "Hrubé pixely alebo hladká 256-farebná grafika.", f2: "Skladby zo štvorkanálového čipu a jukebox s 29 nahranými skladbami z Amigy, PC aj Korgu, od roku 1994 po 2026. Pribúdajú hraním.",
-      f3: "Hry sa ovplyvňujú navzájom ako úlohy na starom počítači.", f4h: "BEZ REKLÁM", f4: "Žiadne reklamy ani sledovanie. Jedna cena, v hrách nič nedokupuješ. Celý album hudby si môžeš kúpiť naraz alebo ho dostaneš hraním.",
+      gh: "Desať hier", f1: "Hrubé pixely alebo hladká 256-farebná grafika.", f2: "Skladby zo štvorkanálového čipu a jukebox s 29 nahranými skladbami z Amigy, PC aj Korgu, od roku 1994 po 2026. Pribúdajú hraním.",
+      f3: "Hry sa ovplyvňujú navzájom ako úlohy na starom počítači.", f4h: "BEZ REKLÁM", f4: "Žiadne reklamy ani sledovanie. Jedna cena, v hrách nič nedokupuješ. Celý album hudby si môžeš kúpiť naraz alebo ho dostaneš hraním.",
       privacy: "Ochrana súkromia", support: "Podpora"
     },
     en: {
@@ -21,11 +21,11 @@ const I18N = (() => {
     },
     pl: {
       tag: "Liczy się gra, nie wygrana.",
-      lead: "Dziesięć gier retro na iPhone'a, iPada i Maca z czasów Atari 800XL i Amigi, Workbench z dyskietkami, 12 jajek i trzy klucze do ukrytej Dyskietki 2. Bez reklam, bez haczyków.",
-      soon: "Pobierz w App Store", m1h: "GRA", m1: "Poziomy, które da się wygrać. Każdy trochę trudniejszy.",
+      lead: "Dziesięć gier retro na iPhone'a, iPada i Maca z czasów Atari 800XL i Amigi, Workbench z dyskietkami, 12 jajek i trzy klucze do ukrytej Dyskietki 2. Bez reklam, bez haczyków.",
+      soon: "Pobierz w App Store", m1h: "GRA", m1: "Poziomy, które da się wygrać. Każdy trochę trudniejszy.",
       m2h: "PARADOKS", m2: "Wersje nie do wygrania. Przycisk DLACZEGO NIE pokazuje dowód matematyczny.",
-      gh: "Dziesięć gier", f1: "Grube piksele albo gładka grafika w 256 kolorach.", f2: "Utwory z czterokanałowego układu i szafa grająca z 29 nagranymi utworami, z Amigi, PC i Korga, od 1994 do 2026. Przybywają podczas gry.",
-      f3: "Gry wpływają na siebie jak zadania na starym komputerze.", f4h: "BEZ REKLAM", f4: "Bez reklam i śledzenia. Jedna cena, w grach niczego nie dokupujesz. Cały album muzyczny kupisz od razu albo zdobędziesz grając.",
+      gh: "Dziesięć gier", f1: "Grube piksele albo gładka grafika w 256 kolorach.", f2: "Utwory z czterokanałowego układu i szafa grająca z 29 nagranymi utworami, z Amigi, PC i Korga, od 1994 do 2026. Przybywają podczas gry.",
+      f3: "Gry wpływają na siebie jak zadania na starym komputerze.", f4h: "BEZ REKLAM", f4: "Bez reklam i śledzenia. Jedna cena, w grach niczego nie dokupujesz. Cały album muzyczny kupisz od razu albo zdobędziesz grając.",
       privacy: "Prywatność", support: "Pomoc"
     },
     de: {
